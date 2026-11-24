@@ -1,0 +1,16 @@
+{
+  "name": "portofolio-ikbar-firdaus",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "assets": "node make-assets.mjs",
+    "build": "node build.mjs",
+    "build:dev": "node build.mjs --dev"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
